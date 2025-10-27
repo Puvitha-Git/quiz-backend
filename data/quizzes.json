@@ -1,0 +1,35 @@
+[
+  {
+    "question": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "Home Tool Markup Language",
+      "Hyperlinks and Text Markup Language",
+      "Hyper Transfer Markup Language"
+    ],
+    "correctAnswer": "Hyper Text Markup Language"
+  },
+  {
+    "question": "Which HTML tag is used for a hyperlink?",
+    "options": ["<a>", "<link>", "<href>", "<url>"],
+    "correctAnswer": "<a>"
+  },
+  {
+    "question": "Which tag is used to display an image in HTML?",
+    "options": ["<img>", "<pic>", "<image>", "<src>"],
+    "correctAnswer": "<img>"
+  }
+,
+  {
+    "domain": "Java",
+    "question": "Which keyword is used for inheritance in Java?",
+    "options": ["extends", "implements", "super", "inherits"],
+    "correctAnswer": "extends"
+  },
+  {
+    "domain": "Python",
+    "question": "What is the output of print(2**3)?",
+    "options": ["6", "8", "9", "23"],
+    "correctAnswer": "8"
+  }
+]
